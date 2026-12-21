@@ -8,8 +8,8 @@
 <meta name="description" content="Crack Packs: the meme trading card game. 65 cards, five rarities, one guaranteed hit per pack. Join the waitlist for the first drop.">
 <meta property="og:title" content="Crack Packs: the meme trading card game">
 <meta property="og:description" content="65 meme cards. Join the waitlist for the first drop.">
-<meta property="og:image" content="img/006-doge.webp">
-<link rel="icon" href="img/006-doge.webp">
+<meta property="og:image" content="006-doge.webp">
+<link rel="icon" href="006-doge.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@400;700&display=swap">
 <style>
@@ -74,9 +74,9 @@ nav .links a.btn{color:#111}nav .btn{min-height:40px;font-size:17px;padding:0 16
     <a class="btn" href="#join">Get on the waitlist</a>
   </div>
   <div class="fan" aria-label="Three Crack Packs cards fanned out">
-    <div class="c holo"><img src="img/007-sigma-male.webp" alt="Sigma Male card, Epic, holo foil"></div>
-    <div class="c holo"><img src="img/006-doge.webp" alt="Doge card, Mythic, holo foil"></div>
-    <div class="c"><img src="img/050-guy-kicking-crocodile.webp" alt="Guy Kicking Crocodile card, Common"></div>
+    <div class="c holo"><img src="007-sigma-male.webp" alt="Sigma Male card, Epic, holo foil"></div>
+    <div class="c holo"><img src="006-doge.webp" alt="Doge card, Mythic, holo foil"></div>
+    <div class="c"><img src="050-guy-kicking-crocodile.webp" alt="Guy Kicking Crocodile card, Common"></div>
   </div>
 </div></header>
 
@@ -178,7 +178,7 @@ const cards = [
   ["041-spinosaurus","Spinosaurus","Common"],["050-guy-kicking-crocodile","Guy Kicking Crocodile","Common"],
   ["051-big-red-boots","Big Red Boots","Common"],["053-boy-dinner","Boy Dinner","Common"]];
 const rail = document.getElementById("rail");
-rail.innerHTML = cards.map(([f,n,r]) => {const h=r==="Epic"||r==="Mythic";return `<figure><div class="pic${h?" holo":""}">${h?'<span class="tag">HOLO</span>':""}<img src="img/${f}.webp" alt="${n} card, ${r}${h?", holo foil":""}" loading="lazy"></div><figcaption>${n} · ${r}${h?" · Holo":""}</figcaption></figure>`}).join("");
+rail.innerHTML = cards.map(([f,n,r]) => {const h=r==="Epic"||r==="Mythic";return `<figure><div class="pic${h?" holo":""}">${h?'<span class="tag">HOLO</span>':""}<img src="${f}.webp" alt="${n} card, ${r}${h?", holo foil":""}" loading="lazy"></div><figcaption>${n} · ${r}${h?" · Holo":""}</figcaption></figure>`}).join("");
 const step = d => rail.scrollBy({left: d * rail.clientWidth * 0.8, behavior: "smooth"});
 document.getElementById("prev").onclick = () => step(-1);
 document.getElementById("next").onclick = () => step(1);
